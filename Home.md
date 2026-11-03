@@ -1,3 +1,5 @@
+> **This fork has moved.** It is archived and no longer updated. The current fork is **[bigEricPool/nodejs-poolController-dashPanel](https://github.com/bigEricPool/nodejs-poolController-dashPanel)**. The page below describes the old AutoSwg % test release (v0.1.0), since replaced by SWG Assist, and is kept as a record.
+
 # nodejs-poolController-dashPanel — AutoSwg % Fork
 
 This repo is the dashboard UI half of the **AutoSwg %** feature. Full
